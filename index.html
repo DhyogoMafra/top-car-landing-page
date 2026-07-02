@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Top Car</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a class="logo" href="#inicio" aria-label="Top Car - início">
+                Top <span>Car</span>
+            </a>
+
+            <nav class="nav-menu" aria-label="Navegação principal">
+                <ul>
+                    <li><a class="active" href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Seu carro merece<br>o <span>melhor cuidado.</span></h1>
+
+                    <p>
+                        Especialistas em manutenção, elétrica automotiva
+                        e ar condicionado com atendimento rápido e de qualidade.
+                    </p>
+
+                    <a href="#contato" class="btn btn-primary" data-focus-contact>
+                        Agendar Serviço
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="about-section">
+            <div class="container about-grid">
+                <div class="about-content">
+                    <span class="section-tag">Sobre nós</span>
+                    <h2>Sobre a Top Car</h2>
+
+                    <p>
+                        Somos uma oficina especializada em manutenção automotiva,
+                        elétrica e ar-condicionado. Atuamos com foco em qualidade,
+                        transparência e atendimento rápido.
+                    </p>
+
+                    <p>
+                        Nossa equipe possui experiência no mercado automotivo e
+                        trabalha para garantir o melhor desempenho do seu veículo.
+                    </p>
+
+                    <a href="#servicos" class="btn btn-dark">Saiba mais</a>
+                </div>
+
+                <div class="about-media">
+                    <img src="./assets/images/mecanico.avif" alt="Mecânico ajustando motor de veículo">
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="services-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-tag">Nossos serviços</span>
+                    <h2>Nossos Serviços</h2>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card" data-service="Manutenção" role="button" tabindex="0" aria-label="Selecionar serviço de manutenção">
+                        <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>
+
+                        <div>
+                            <h3>Manutenção</h3>
+                            <p>Serviço completo para seu veículo.</p>
+                        </div>
+                    </article>
+
+                    <article class="service-card" data-service="Elétrica" role="button" tabindex="0" aria-label="Selecionar serviço de elétrica">
+                        <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+
+                        <div>
+                            <h3>Elétrica</h3>
+                            <p>Diagnóstico e reparos elétricos automotivos.</p>
+                        </div>
+                    </article>
+
+                    <article class="service-card" data-service="Ar-condicionado" role="button" tabindex="0" aria-label="Selecionar serviço de ar-condicionado">
+                        <i class="fa-solid fa-snowflake" aria-hidden="true"></i>
+
+                        <div>
+                            <h3>Ar-condicionado</h3>
+                            <p>Manutenção e recarga de ar automotivo.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="contact-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-tag">Fale conosco</span>
+                    <h2>Entre em Contato</h2>
+                </div>
+
+                <form id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome" autocomplete="name" aria-describedby="nome-error">
+                        <small class="form-error" id="nome-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="Digite seu número" inputmode="tel" autocomplete="tel" aria-describedby="telefone-error">
+                        <small class="form-error" id="telefone-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="Digite seu e-mail" autocomplete="email" aria-describedby="email-error">
+                        <small class="form-error" id="email-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem" aria-describedby="mensagem-error"></textarea>
+                        <small class="form-error" id="mensagem-error"></small>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Enviar</button>
+                    <p class="form-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>Top Car © 2026. Seu carro merece o melhor cuidado.</p>
+        </div>
+    </footer>
+
+    <a class="whatsapp-float" href="#" aria-label="Conversar pelo WhatsApp" title="Conversar pelo WhatsApp">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
